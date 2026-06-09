@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "SmartTask",
+    "slug": "smart-task",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "android": {
+      "package": "com.smarttask.app"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c88edde9-b382-4650-8f4b-19078f080e26"
+      }
+    },
+    "owner": "saiyn36"
+  }
+}
